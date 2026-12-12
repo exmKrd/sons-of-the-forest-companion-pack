@@ -206,4 +206,4 @@ instead of running an old one.
 
 ---
 
-*sons-of-the-forest-companion-pack · Updated 2026-12-11 · Shared under the MIT License*
+*sons-of-the-forest-companion-pack · Updated 2026-12-12 · Shared under the MIT License*
